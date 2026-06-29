@@ -38,8 +38,8 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/4-learn/devops-demo:${{ github.sha }}
-            ghcr.io/4-learn/devops-demo:latest
+            ghcr.io/wkbarret-eng/0629:${{ github.sha }}
+            ghcr.io/wkbarret-eng/0629:latest
 
       - name: Update Config Repo
         env:
